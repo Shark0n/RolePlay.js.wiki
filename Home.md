@@ -35,17 +35,17 @@ phpBB forum role play JS script
 ###########################################################################
     
 Можно задать свою высоту и ширину для всех игровых аватарок в пикселях
-	
+    
     var avatarHeight = '128';
     var avatarWidth = '128';
 	
 1. Указываем название существующей игры №1
-
+    
     gametitle = 'Случай в тихом океане';
     gamesArr[gametitle] = [];
 
 2. Описываем существующих игроков
-	
+    
     gamesArr[gametitle]['Shark0n'] = {
         'fakeNickname':'Бенджамин Тод',
         'fakeAvatar':'http://webnewsmedia.net/wp-content/uploads/2012/12/Detective-903x1024.jpg'
@@ -64,12 +64,11 @@ phpBB forum role play JS script
     };
 
 Повторяем тоже самое для следующей игры
-
+    
     gametitle = '<Название темы>';
     gamesArr[gametitle]['<Ник игрока>'] = {
         'fakeNickname':'<игровое имя>',
         'fakeAvatar':'<игровая аватарка>'
     };
-    
 	  
 3. Готово! Остальное, скрипт сделает сам
