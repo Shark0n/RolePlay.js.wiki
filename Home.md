@@ -28,7 +28,7 @@ phpBB forum role play JS script
 Выполняем шаги 1 и 2. Затем копируем скрипт roleplay.js на хостинг в корневую папку форума или папку скриптов js для форума <локальный путь до скрипта на хостинге>/.
 Прописываем в <header> в index.php форума следующую строку без "//"
 
-<script src="<локальный путь до скрипта на хостинге>/roleplay.js"></script>
+    <script src="<локальный путь до скрипта на хостинге>/roleplay.js"></script>
 
 Можно описать несколько игр сразу или добавлять по мере необходимости.
 Скрипт сам определяет по названию темы - нужно ли ему выполняться или нет.
@@ -36,39 +36,40 @@ phpBB forum role play JS script
     
 Можно задать свою высоту и ширину для всех игровых аватарок в пикселях
 	
-var avatarHeight = '128';
-var avatarWidth = '128';
+    var avatarHeight = '128';
+    var avatarWidth = '128';
 	
 1. Указываем название существующей игры №1
 
-gametitle = 'Случай в тихом океане';
-gamesArr[gametitle] = [];
+    gametitle = 'Случай в тихом океане';
+    gamesArr[gametitle] = [];
 
 2. Описываем существующих игроков
 	
-gamesArr[gametitle]['Shark0n'] = {
-'fakeNickname':'Бенджамин Тод',
-'fakeAvatar':'http://webnewsmedia.net/wp-content/uploads/2012/12/Detective-903x1024.jpg'
-};
-gamesArr[gametitle]['Starc'] = {
-'fakeNickname':'Элиос Мур',
-'fakeAvatar':'http://rewalls.com/images/201012/reWalls.com_12147.jpg'
-};
-gamesArr[gametitle]['Фрайзен'] = {
-'fakeNickname':'Стив Лоуренс',
-'fakeAvatar':'http://img2.1001golos.ru/ratings/73000/72387/pic1.jpg'
-};
-gamesArr[gametitle]['Gellert Grindelwald'] = {
-'fakeNickname':'Эмили Джонс',
-'fakeAvatar':'http://static.kinokopilka.tv/system/images/photos/images/000/128/772/128772_large.jpg'
-};
+    gamesArr[gametitle]['Shark0n'] = {
+        'fakeNickname':'Бенджамин Тод',
+        'fakeAvatar':'http://webnewsmedia.net/wp-content/uploads/2012/12/Detective-903x1024.jpg'
+    };
+    gamesArr[gametitle]['Starc'] = {
+        'fakeNickname':'Элиос Мур',
+        'fakeAvatar':'http://rewalls.com/images/201012/reWalls.com_12147.jpg'
+    };
+    gamesArr[gametitle]['Фрайзен'] = {
+        'fakeNickname':'Стив Лоуренс',
+        'fakeAvatar':'http://img2.1001golos.ru/ratings/73000/72387/pic1.jpg'
+    };
+    gamesArr[gametitle]['Gellert Grindelwald'] = {
+        'fakeNickname':'Эмили Джонс',
+        'fakeAvatar':'http://static.kinokopilka.tv/system/images/photos/images/000/128/772/128772_large.jpg'
+    };
 
 Повторяем тоже самое для следующей игры
-gametitle = '<Название темы>';
-gamesArr[gametitle]['<Ник игрока>'] = {
-'fakeNickname':'<игровое имя>',
-'fakeAvatar':'<игровая аватарка>'
-};
+
+    gametitle = '<Название темы>';
+    gamesArr[gametitle]['<Ник игрока>'] = {
+        'fakeNickname':'<игровое имя>',
+        'fakeAvatar':'<игровая аватарка>'
+    };
     
 	  
 3. Готово! Остальное, скрипт сделает сам
