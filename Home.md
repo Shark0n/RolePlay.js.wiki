@@ -14,7 +14,7 @@ phpBB forum role play JS script
 Автор: Shark0n callups@gmail.com
 
 Требования:
-- движок форума phpbb 3.0.x
+- движок форума phpbb 3.0.11 и выше (возможно, поддерживается любой 3.0.x)
 - jQuery 1.5.2 или выше
 
 История версий:
