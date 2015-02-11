@@ -26,7 +26,7 @@ phpBB forum role play JS script
 # Installation
 
 Выполняем шаги 1 и 2. Затем копируем скрипт roleplay.js на хостинг в корневую папку форума или папку скриптов js для форума <локальный путь до скрипта на хостинге>/.
-Прописываем в <header> в index.php форума следующую строку без "//"
+Прописываем в <header> в index.php форума следующую строку
 
     <script src="<локальный путь до скрипта на хостинге>/roleplay.js"></script>
 
@@ -39,11 +39,13 @@ phpBB forum role play JS script
     var avatarHeight = '128';
     var avatarWidth = '128';
 
+...1. 
 Указываем название существующей игры №1
 
     gametitle = 'Случай в тихом океане';
     gamesArr[gametitle] = [];
 
+...2. 
 Описываем существующих игроков
 
     gamesArr[gametitle]['Shark0n'] = {
